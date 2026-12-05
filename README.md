@@ -5,14 +5,14 @@
 I own end-to-end quality for live production web and mobile apps, from test planning and execution to security escalation and release sign-off. 2.5+ years in QA.
 
 🌐 **Portfolio:** [Portfolio](https://vishnushanmugam.github.io/Portfolio/)
-💼 **LinkedIn:** [linkedin](https://www.linkedin.com/in/vishnu-shanmugam/)
+💼 **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/vishnu-shanmugam/)
 📫 **Email:** [Email](mailto:vishnuskalai21@gmail.com)
 
 ---
 
 ### 🧪 What I do
 
-- **QA Engineer at DeutNet Solutions**: testing ShipFarmy, a B2B fresh-produce marketplace, and its Navi AI assistant. I check LLM answers for accuracy and hallucinations, and test in English, German and Italian.
+- **QA Engineer at DeutNet Solutions**: testing a client’s B2B e-commerce platform and its AI chat assistant. I check LLM answers for accuracy and hallucinations, and run multi-language localization testing.
 - **Previously at Sentionix Technologies**: wrote and ran **3,000+ test cases** for digri.ai, found **5+ high-risk defects per sprint**, and stepped in as acting Scrum Master.
 - Use Gen AI tools (ChatGPT, Gemini, Claude) in daily QA work, cutting test-design time by **up to 50%**.
 
